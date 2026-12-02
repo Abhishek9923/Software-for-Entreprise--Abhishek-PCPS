@@ -1,0 +1,24 @@
+{
+  "name": "banana-math-game",
+  "version": "1.2.0",
+  "description": "Banana Math Game - CIS046-3 Software For Enterprise (React, Express, PostgreSQL, EventEmitter/SSE, HttpOnly Cookie + JWT, Marc Conrad Banana API)",
+  "scripts": {
+    "start": "npm run start:backend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test",
+    "dev": "node -e \"const { spawn } = require('child_process'); spawn('npm', ['start'], { cwd: './backend', stdio: 'inherit' }); spawn('npm', ['run', 'dev'], { cwd: './frontend', stdio: 'inherit' });\""
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "express",
+    "postgres",
+    "banana-game",
+    "cis046-3",
+    "software-for-enterprise"
+  ],
+  "author": "Abhishek Khanal",
+  "license": "MIT"
+}
